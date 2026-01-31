@@ -1,0 +1,36 @@
+body {
+      font-family: Arial, sans-serif;
+        margin: 40px;
+          line-height: 1.6;
+            color: #222;
+            }
+
+            header {
+              text-align: center;
+                margin-bottom: 40px;
+                }
+
+                header a {
+                  margin: 0 10px;
+                    text-decoration: none;
+                      color: #0073e6;
+                      }
+
+                      h1 {
+                        margin-bottom: 5px;
+                        }
+
+                        section {
+                          margin-bottom: 35px;
+                          }
+
+                          ul {
+                            list-style-type: square;
+                              margin-left: 20px;
+                              }
+
+                              footer {
+                                text-align: center;
+                                  font-size: 14px;
+                                    color: #666;
+                                    }
